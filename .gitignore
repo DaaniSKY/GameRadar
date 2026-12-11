@@ -1,0 +1,34 @@
+# Dependências
+node_modules/
+
+# Build do Vite
+dist/
+
+# Variáveis de ambiente (credenciais)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Arquivos temporários
+*.tmp
+*.temp
+tmp/
+temp/
+.cache/
+
+# Sistema operacional / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Claude Code local
+.claude/

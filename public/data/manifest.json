@@ -1,0 +1,118 @@
+{
+  "updatedAt": "2026-12-11T22:30:26.592Z",
+  "default": "2027",
+  "datasets": [
+    {
+      "id": "2015",
+      "label": "2015",
+      "file": "data/games-2015.json",
+      "total": 2801,
+      "updatedAt": "2026-12-11T22:26:09.760Z"
+    },
+    {
+      "id": "2016",
+      "label": "2016",
+      "file": "data/games-2016.json",
+      "total": 3339,
+      "updatedAt": "2026-12-11T22:26:33.411Z"
+    },
+    {
+      "id": "2017",
+      "label": "2017",
+      "file": "data/games-2017.json",
+      "total": 3327,
+      "updatedAt": "2026-12-11T22:26:58.442Z"
+    },
+    {
+      "id": "2018",
+      "label": "2018",
+      "file": "data/games-2018.json",
+      "total": 3194,
+      "updatedAt": "2026-12-11T22:27:22.487Z"
+    },
+    {
+      "id": "2019",
+      "label": "2019",
+      "file": "data/games-2019.json",
+      "total": 2951,
+      "updatedAt": "2026-12-11T22:27:46.472Z"
+    },
+    {
+      "id": "2020",
+      "label": "2020",
+      "file": "data/games-2020.json",
+      "total": 2829,
+      "updatedAt": "2026-12-11T22:28:08.115Z"
+    },
+    {
+      "id": "2021",
+      "label": "2021",
+      "file": "data/games-2021.json",
+      "total": 2871,
+      "updatedAt": "2026-12-11T22:28:33.495Z"
+    },
+    {
+      "id": "2022",
+      "label": "2022",
+      "file": "data/games-2022.json",
+      "total": 2576,
+      "updatedAt": "2026-12-11T22:28:52.216Z"
+    },
+    {
+      "id": "2023",
+      "label": "2023",
+      "file": "data/games-2023.json",
+      "total": 2483,
+      "updatedAt": "2026-12-11T22:29:12.690Z"
+    },
+    {
+      "id": "2024",
+      "label": "2024",
+      "file": "data/games-2024.json",
+      "total": 3028,
+      "updatedAt": "2026-12-11T22:29:35.168Z"
+    },
+    {
+      "id": "2025",
+      "label": "2025",
+      "file": "data/games-2025.json",
+      "total": 3362,
+      "updatedAt": "2026-12-11T22:29:58.286Z"
+    },
+    {
+      "id": "2026",
+      "label": "2026",
+      "file": "data/games-2026.json",
+      "total": 4110,
+      "updatedAt": "2026-12-11T22:30:26.301Z"
+    },
+    {
+      "id": "2027",
+      "label": "2027",
+      "file": "data/games-2027.json",
+      "total": 2620,
+      "updatedAt": "2026-12-11T22:24:50.081Z"
+    },
+    {
+      "id": "2028",
+      "label": "2028",
+      "file": "data/games-2028.json",
+      "total": 79,
+      "updatedAt": "2026-12-11T22:24:51.227Z"
+    },
+    {
+      "id": "2029",
+      "label": "2029",
+      "file": "data/games-2029.json",
+      "total": 5,
+      "updatedAt": "2026-12-11T22:24:52.136Z"
+    },
+    {
+      "id": "tba",
+      "label": "TBA",
+      "file": "data/games-tba.json",
+      "total": 6599,
+      "updatedAt": "2026-12-11T22:25:14.159Z"
+    }
+  ]
+}

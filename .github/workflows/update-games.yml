@@ -1,0 +1,48 @@
+name: Atualizar jogos
+
+# Todo dia às 06:00 UTC busca 2027–2029 + TBA na IGDB e faz commit se os
+# JSONs em public/data mudarem. Também pode ser rodado à mão na aba Actions.
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-games
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Buscar jogos na IGDB
+        run: npm run fetch:upcoming
+        env:
+          # O script lê TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET (a IGDB usa o login da Twitch).
+          TWITCH_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
+
+      - name: Commit se os dados mudaram
+        run: |
+          if git diff --quiet -- public/data; then
+            echo "Nenhuma mudança em public/data."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data
+          git commit -m "chore(data): atualizar jogos $(date -u +%Y-%m-%d)"
+          git push

@@ -1,0 +1,33 @@
+{
+  "name": "games-calendar-2027",
+  "version": "0.1.0",
+  "description": "Coleta e organiza os jogos com lançamento previsto para 2027 usando a API da IGDB (v4).",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "fetch": "node scripts/fetch-games.js 2027",
+    "fetch:all": "node scripts/fetch-games.js all",
+    "fetch:upcoming": "node scripts/fetch-games.js upcoming",
+    "fetch:archive": "node scripts/fetch-games.js archive",
+    "fetch:manifest": "node scripts/fetch-games.js manifest"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "dotenv": "^16.4.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.2"
+  }
+}
