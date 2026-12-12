@@ -32,8 +32,8 @@ jobs:
         run: npm run fetch:upcoming
         env:
           # O script lê TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET (a IGDB usa o login da Twitch).
-          TWITCH_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
-          TWITCH_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
 
       - name: Commit se os dados mudaram
         run: |
