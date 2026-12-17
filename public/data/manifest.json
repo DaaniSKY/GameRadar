@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:22:28.198Z",
+  "updatedAt": "2026-12-17T11:58:19.858Z",
   "default": "2027",
   "datasets": [
     {
@@ -90,29 +90,29 @@
       "id": "2027",
       "label": "2027",
       "file": "data/games-2027.json",
-      "total": 2787,
-      "updatedAt": "2026-12-16T16:22:16.236Z"
+      "total": 2817,
+      "updatedAt": "2026-12-17T11:58:08.010Z"
     },
     {
       "id": "2028",
       "label": "2028",
       "file": "data/games-2028.json",
       "total": 82,
-      "updatedAt": "2026-12-16T16:22:16.913Z"
+      "updatedAt": "2026-12-17T11:58:08.643Z"
     },
     {
       "id": "2029",
       "label": "2029",
       "file": "data/games-2029.json",
       "total": 5,
-      "updatedAt": "2026-12-16T16:22:17.445Z"
+      "updatedAt": "2026-12-17T11:58:09.048Z"
     },
     {
       "id": "tba",
       "label": "TBA",
       "file": "data/games-tba.json",
-      "total": 6670,
-      "updatedAt": "2026-12-16T16:22:27.906Z"
+      "total": 6672,
+      "updatedAt": "2026-12-17T11:58:19.603Z"
     }
   ]
 }
